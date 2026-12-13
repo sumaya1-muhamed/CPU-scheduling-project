@@ -1,9 +1,7 @@
 #include "moderninterface.h"
-
 #include "Process.h"
 #include "Scheduler.h"
 #include "Results.h"
-
 #include <QtWidgets>
 #include <QPainter>
 #include <QSignalBlocker>
@@ -13,7 +11,6 @@
 #include <vector>
 
 namespace {
-
 QLabel *makeLabel(const QString &text, const char *style = nullptr)
 {
     auto *item = new QLabel(text);
@@ -37,7 +34,7 @@ QString processName(int index)
     return index < 0 ? QStringLiteral("Idle") : QStringLiteral("P%1").arg(index + 1);
 }
 
-} // namespace
+} 
 
 class ModernChart : public QWidget
 {
