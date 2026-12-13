@@ -1,1 +1,1 @@
-# CPU-scheduling-ptoject
+# CPU-scheduling-project
