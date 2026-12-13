@@ -1,10 +1,8 @@
 #pragma once
-
 #include <QWidget>
 #include <QVariantAnimation>
 #include <QTimer>
 #include <vector>
-
 class QComboBox;
 class QLabel;
 class QPushButton;
